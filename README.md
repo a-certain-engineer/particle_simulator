@@ -2,3 +2,4 @@ This is a simple particle simulation tool for visualizing interesting particle s
 of the particle as simple cubes. The algorithms employed are, as of right now extremeley simple and inefficient hence it cannot be used for simulations with a too big number of particles, especially with the current algorithm for 
 calculating particle particle interactions. When i will have the time i want to implement a Barnes Hut algorithm to actually make useful modelling of big number of particle interacting with each other. I want also to implement some 
 particle collision functions and i want to expand the current particle code structure so that i can simulate more complex physical behaviour including in the particle structure, charge, mass, spin and so on and so forth.
+In particular i want to implement OpenMP implementation of some of the algorithm, both to practice using that tool and to make much bigger simulations possible in comparision with the current ones.
